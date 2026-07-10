@@ -124,40 +124,36 @@ module tb_fp_mul;
 
         $display("OPERANDS");
         $display("SRCA\t\t\t\t|\tSRCB");
-        $display("\tvalue = 0x%04h\t\t|\tvalue = 0x%04h",
+        $display("\tvalue = h'%04h\t\t|\tvalue = h'%04h",
                  srca, srcb);
 
-        $display("\tsign = %1d\t\t|\tsign = %1d",
+        $display("\tsign  = d'%1d\t\t|\tsign  = d'%1d",
                  srca[15], srcb[15]);
 
-        $display("\texp = 0x%02h (%2d)\t\t|\texp = 0x%02h (%2d)",
-                 srca[14:10], srca[14:10],
-                 srcb[14:10], srcb[14:10]);
+        $display("\texp   = h'%02h\t\t|\texp   = h'%02h",
+                 srca[14:10], srcb[14:10]);
 
-        $display("\tman = 0x%03h\t\t|\tman = 0x%03h",
-                 srca[9:0],
-                 srcb[9:0]);
+        $display("\tman   = h'%03h\t\t|\tman   = h'%03h",
+                 srca[9:0], srcb[9:0]);
 
         $display("");
 
         $display("RESULTS");
         $display("\tEXPECTED\t\t|\tOBTAINED");
 
-        $display("\tvalue = 0x%04h\t\t|\tvalue = 0x%04h",
+        $display("\tvalue = h'%04h\t\t|\tvalue = h'%04h",
                  exp_result,
                  result);
 
-        $display("\tsign  = %1d\t\t|\tsign  = %1d",
+        $display("\tsign  = d'%1d\t\t|\tsign  = d'%1d",
                  exp_result[15],
                  result[15]);
 
-        $display("\texp = 0x%02h (%2d)\t\t|\texp = 0x%02h (%2d)",
+        $display("\texp   = h'%02h\t\t|\texp   = h'%02h",
                  exp_result[14:10],
-                 exp_result[14:10],
-                 result[14:10],
                  result[14:10]);
 
-        $display("\tman = 0x%03h\t\t|\tman = 0x%03h",
+        $display("\tman   = h'%03h\t\t|\tman   = h'%03h",
                  exp_result[9:0],
                  result[9:0]);
 
@@ -175,6 +171,25 @@ module tb_fp_mul;
                  $signed({1'b0,result[9:0]}) -
                  $signed({1'b0,exp_result[9:0]}));
 
+        $display("");
+
+        $display("INTERNALS");
+        $display("  zeros_ = d'%0d", dut.zeros_ - 11);
+        $display("  nz_    = d'%0d", dut.nz_);
+        $display("  e_t_   = h'%0h", dut.e_t_);
+        $display("  ov_    = d'%0d", dut.ov_);
+        $display("  m_t_   = h'%0h", dut.m_t_);
+        $display("");
+        $display("  Mantisas obtenidas");
+        $display("  m_a_   = h'%0h", dut.m_a_);
+        $display("  d_a_   = h'%0h", dut.d_a_);
+        $display("  ze_a_  = d'%0d", dut.zeros_a_ - 5);
+        $display("  m_a_d_ = h'%0h", dut.m_a_d_);
+        $display("");
+        $display("  m_b_   = h'%0h", dut.m_b_);
+        $display("  d_b_   = h'%0h", dut.d_b_);
+        $display("  ze_b_  = d'%0d", dut.zeros_b_ - 5);
+        $display("  m_b_d_ = h'%0h", dut.m_b_d_);
         $display("");
 
         $display("FLAGS");

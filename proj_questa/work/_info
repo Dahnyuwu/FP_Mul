@@ -14,14 +14,14 @@ Z1 dC:/Escuela/FP_Multiplier/proj_questa
 T_opt
 !i145 1
 !i144 0
-!s110 1783573618
-VgEDB^n0io=CX]_f=:DJPe0
+!s110 1783670145
+VzYf=W?ULF361P`XB@MhI70
 04 9 4 work tb_fp_mul fast 0
-=1-44e517c92f75-6a4f2c71-1b5-6484
+=1-44e517c92f75-6a50a580-18f-59c4
 R0
 !s12f OEM100
 !s12b OEM100
-!s124 OEM10U65 
+!s124 OEM10U127 
 !s135 nogc
 o-quiet -auto_acc_if_foreign -work work +acc
 tCvgOpt 0 defaultOptions 1107585188
@@ -30,23 +30,23 @@ OL;O;2025.2;82
 vCLZ
 Z2 2../src/fp_mul.sv|../src/tb_fp_mul.sv
 Z3 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
-Z4 !s110 1783573616
+Z4 !s110 1783670143
 !i10b 1
-!s100 O^8`;2_M1;b4k1H=B;O:_1
-IDfkPki8CW9^Qe^z06iM=i0
+!s100 R8hN<Q9mGT5zN=L<TH7eW2
+IE]6E=QC752I;;o5V^6@Na1
 S1
 R1
-Z5 w1783573612
+Z5 w1783670138
 Z6 8../src/fp_mul.sv
 Z7 F../src/fp_mul.sv
 !i122 0
-L0 43 46
+L0 78 46
 Z8 VDg1SIo80bB@j0V0VzS_@n1
 Z9 OL;L;2025.2;82
 r1
 !s85 0
 31
-Z10 !s108 1783573616.000000
+Z10 !s108 1783670143.000000
 Z11 !s107 ../src/tb_fp_mul.sv|../src/fp_mul.sv|
 Z12 !s90 -sv|../src/fp_mul.sv|../src/tb_fp_mul.sv|
 !i113 0
@@ -58,15 +58,15 @@ R2
 R3
 R4
 !i10b 1
-!s100 9M;OaBWiOX2g:WKZ^jOWc2
-IGO1Q<:;e8A^diS0oWZMjb1
+!s100 [MkSdETJ7H7ah:EB:nC4b0
+Ih5SZ^W0N_@[8F^Da:]EUl1
 S1
 R1
 R5
 R6
 R7
 !i122 0
-L0 1 39
+L0 1 74
 R8
 R9
 r1
@@ -83,15 +83,15 @@ R2
 R3
 R4
 !i10b 1
-!s100 8>X9Dd2CGC46L;:a@=Fk_0
-Ii70<O17TKo^F3L@zYjTV<1
+!s100 P838:dJ7PF_3>GF;??ZiE3
+IXV56kk9=6bc9RG7VeDINk0
 S1
 R1
-w1783572129
+w1783667459
 8../src/tb_fp_mul.sv
 F../src/tb_fp_mul.sv
 !i122 0
-L0 3 208
+L0 3 223
 R8
 R9
 r1
