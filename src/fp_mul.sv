@@ -12,63 +12,117 @@ module fp_mul(
     logic           ov_, d_a_, d_b_;
     logic   [5:0]   zeros_, nz_;
     logic   [3:0]   zeros_a_, zeros_b_, e_a_d_, e_b_d_;
-    logic   signed [7:0]   e_t_;
+    logic   signed [11:0]   e_t_, e_t_d_, e_adj_;
     logic           s_a_, s_b_;
     logic   [4:0]   e_a_, e_b_;
     logic   [10:0]  m_a_, m_b_, m_a_d_, m_b_d_;
-    logic   [21:0]  m_r_, m_l_, m_t_;
+    logic   [10:0]   m_f_1_, m_f_2_;
+    logic   [21:0]  m_r_, m_l_, m_t_, m_d_;
+    logic           g_, r_, s_, l_, r_up_;
+    logic           NaNa_, NaNb_, sNaN_a_, sNaN_b_, zero_a_, zero_b_, inf_a_, inf_b_;
+    logic           NV_, DZ_, OF_, UF_, NX_;
 
-    assign fflags = 5'b0;
-    
+    localparam RNE = 3'd0;
+    localparam RTZ = 3'd1;
+    localparam RDN = 3'd2;
+    localparam RUP = 3'd3;
+    localparam RMM = 3'd4;
 
     // Reorder FP 
-        assign s_a_     = srca[15];
-        assign e_a_     = (~|srca[14:10]) ? 5'b1: srca[14:10];
-        assign m_a_     = {|srca[14:10], srca[9:0]};
-        assign m_a_d_   = m_a_ << (zeros_a_ - 5);  
-        assign d_a_     = |srca[14:10];
+        // Valores A
+            assign s_a_     = srca[15];                                 // Signo
+            assign e_a_     = (~|srca[14:10]) ? 5'b1: srca[14:10];      // Exponente A con manejo de dernormal 1 para Exp = 0
+            assign m_a_     = {|srca[14:10], srca[9:0]};                // Mantisa A con extension de bit implicito y manejo denormal
+            assign m_a_d_   = m_a_ << (zeros_a_ - 5);                   // Mantisa denormal normalizada (-5 por bug de CLZ)
+            assign d_a_     = |srca[14:10];                             // Indicador de valor denormal
 
-        assign s_b_     = srcb[15];
-        assign e_b_     = (~|srcb[14:10]) ? 5'b1: srcb[14:10];
-        assign m_b_     = {|srcb[14:10], srcb[9:0]};  // 0 for dernomal, 1 for normal
-        assign m_b_d_   = m_b_ << (zeros_b_ - 5);  
-        assign d_b_     = |srcb[14:10];                // Denormal B
+        // Valores B
+            assign s_b_     = srcb[15];                                 // Signo
+            assign e_b_     = (~|srcb[14:10]) ? 5'b1: srcb[14:10];      // Exponente B con manejo de dernormal 1 para Exp = 0
+            assign m_b_     = {|srcb[14:10], srcb[9:0]};                // Mantisa B con extension de bit implicito y manejo denormal       
+            assign m_b_d_   = m_b_ << (zeros_b_ - 5);                   // Mantisa denormal normalizada (-5 por bug de CLZ)
+            assign d_b_     = |srcb[14:10];                             // Indicador de valor denormal    
 
-    // Result sign
-        assign result[15] = s_a_ ^ s_b_;
-
-    // Ajuste de exponente
-        assign nz_  = ov_ ? 5'h01: ~(zeros_ - 11) + 1;
-    
     // Calculo Denormal Exp a & b
-        assign e_a_d_ = ~d_a_ ? zeros_a_: 4'b0;
-        assign e_b_d_ = ~d_b_ ? zeros_b_: 4'b0;
+        assign e_a_d_ = ~d_a_ ? (zeros_a_ - 5): 4'b0;                   // Shifts denormal (-5 por bug de CLZ)
+        assign e_b_d_ = ~d_b_ ? (zeros_b_ - 5): 4'b0;                   // Shifts denormal (-5 por bug de CLZ)
+        assign e_t_d_ = -e_t_ - 14;                                     // Shift para denormalizar
+
+    // Casos especiales
+        assign NaNa_ = &e_a_;                                           // Calculo de NaN
+        assign NaNb_ = &e_b_;                                           // Calculo de NaN
+        assign sNaN_a_ = NaNa_ & ~m_a_[9];                              // Calculo de qNaN   
+        assign sNaN_b_ = NaNb_ & ~m_b_[9];                              // Calculo de qNaN           
+        assign zero_a_ = ~( |srca[14:0] );                              // Zero A
+        assign zero_b_ = ~( |srcb[14:0] );                              // Zero B
+        assign inf_a_  = (&srca[14:10]) & ~( |srca[9:0] );              // Inf A
+        assign inf_b_  = (&srcb[14:10]) & ~( |srcb[9:0] );              // Inf B
 
     // Calculo de exponente
-        assign e_t_ = ($signed(e_a_ + e_b_ - 15 + zeros_ - 11) < $signed(-14)) ? 8'b0: $signed(e_a_ + e_b_ - 15 + zeros_ - 11);
+        assign e_t_ = (e_a_ - 15 - e_a_d_) + (e_b_ - 15 - e_b_d_);      // Calculo de exp temporal
+        assign  e_adj_ = e_t_ + m_t_[21] + m_f_2_[10];
 
-    assign result[14:10] = (e_t_ > 'h1E) ? 5'h1F: (e_t_[4:0]);
+    // Mantisas intermedias
+        assign m_f_1_   =    (e_t_ > 30)   ? 10'b0:
+                            (e_t_ < -14)  ? m_d_[19:10]:
+                            (m_t_[21])    ? m_r_[19:10]: 
+                                            m_l_[19:10]; 
 
-    assign result[9:0] = (e_t_ > 'h1E) ? 10'b0: (m_t_[21] ? m_r_[19:10]: m_l_[19:10]); 
+        assign m_f_2_   = m_f_1_ + r_up_;
+        
+        assign m_d_ = m_t_ >> e_t_d_;                                       // Mantisa denormal
+        assign m_r_ = m_t_ >> 1;                                            // Mantisa overflow
+        assign m_l_ = m_t_ << (zeros_ - 11);                                // Mantisa normalizada (-11 por bug CLZ)
+
+        assign m_t_ =   (~d_a_ & ~d_b_) ? ((m_a_d_) * (m_b_d_)) :           // Mantisa con denormal
+                        (~d_a_)         ? ((m_a_d_) * m_b_)     :           // Mantisa con denormals
+                        (~d_b_)         ? (m_a_ * (m_b_d_))     :           // Mantisa con denormals
+                                          (m_a_ * m_b_);                    // Mantisa sin denormals
     
-    assign m_r_ = m_t_ >> 1;
-    assign m_l_ = m_t_ << (zeros_ - 11);
+    // Signo final
+        assign result[15] = (NaNa_) ? s_a_:                                     // Asignacion del NaN
+                            (NaNb_) ? s_b_:                                     // Asignacion del NaN
+                                      s_a_ ^ s_b_;                              // Calculo de signo
 
-    // Primer approach de mantisa
-        assign m_t_ =   (~d_a_ & ~d_b_) ? ((m_a_d_) * (m_b_d_)):
-                        (~d_a_)         ? ((m_a_d_) * m_b_):
-                        (~d_b_)         ? (m_a_ * (m_b_d_)):
-                                          (m_a_ * m_b_);
-        // Deteccion de overflow
-        assign ov_  = m_t_[21];
+    // Exponente final
+        assign result[14:10] =  (NaNa_) ? srca[14:10] :
+                                (NaNb_) ? srcb[14:10] :
+                                (e_adj_ > 15)  ? 5'h1F :
+                                (e_adj_ < -14) ? 5'h00 :
+                                                (e_adj_ + 15);
+
+    // Mantisa final
+        assign result[9:0] =    (NaNa_) ? m_a_[9:0]:                             // Asignacion del NaN
+                                (NaNb_) ? m_b_[9:0]:                             // Asignacion del NaN
+                                (result[14:10] == 'h1F) ? 10'b0: 
+                                (m_f_2_[10]) ? m_f_2_[10:1]: 
+                                            m_f_2_[9:0]; 
+
+    // Banderas
+        assign NV_ = (inf_a_ & zero_b_) | (inf_b_ & zero_a_) | sNaN_a_ | sNaN_b_;
+        assign DZ_ = 1'b0;
+        assign OF_ = ~(NaNa_ | NaNb_) & (e_adj_ > 15);
+        assign NX_ = ~(NaNa_ | NaNb_) & (g_ | r_ | s_);
+        assign UF_ = ~(NaNa_ | NaNb_) & (e_adj_ < -14) & NX_;
+
+        assign fflags = {NV_, DZ_, OF_, UF_, NX_};
+
+    // Bits redondeo 
+        assign l_ = m_f_1_[10];                                           // LSB
+        assign g_ = m_f_1_[9];                                            // Guard
+        assign r_ = m_f_1_[8];                                            // Round
+        assign s_ = |m_f_1_[7:0];                                         // Sticky
+
+        assign r_up_ =  (rm == RNE) ? (g_ & (r_ | s_ | l_)) :
+                        (rm == RTZ) ? 1'b0 :
+                        (rm == RDN) ? ((s_a_ ^ s_b_)  & (g_ | r_ | s_)) :
+                        (rm == RUP) ? (~(s_a_ ^ s_b_) & (g_ | r_ | s_)) :
+                        (rm == RMM) ? g_ :
+                                      1'b0;
     
-    // Normalizacion result
+    // Shifts normalizacion, denormal A y denormal B
         CLZ #(.WIDTH(21+11)) Ze (.in({11'b0, m_t_[20:0]}), .out(zeros_));
-
-    // Denormal A shifts
         CLZ #(.WIDTH(11+5)) Zea(.in(m_a_), .out(zeros_a_));
-    
-    // Denormal B shifts
         CLZ #(.WIDTH(11+5)) Zeb(.in(m_b_), .out(zeros_b_));
 
 endmodule
