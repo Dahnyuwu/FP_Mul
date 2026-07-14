@@ -4,7 +4,7 @@ module tb_fp_mul;
 
   parameter string VECTOR_FILE = "f16_mul_vectors.txt";
 
-  logic clk;
+  logic clk, rst;
 
   //--------------------------------------------------------------------------
   // Estímulos
@@ -32,6 +32,8 @@ module tb_fp_mul;
   // DUT
   //--------------------------------------------------------------------------
   fp_mul dut (
+    .clk(clk),
+    .rst(rst),
     .srca   (srca),
     .srcb   (srcb),
     .rm     (rm),
@@ -44,6 +46,8 @@ module tb_fp_mul;
   //--------------------------------------------------------------------------
   initial begin
     clk = 0;
+    rst=0;
+    #5 rst=1;
     forever #5 clk = ~clk;
   end
 

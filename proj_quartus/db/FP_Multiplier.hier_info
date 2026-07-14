@@ -1,0 +1,1317 @@
+|fp_mul
+srca[0] => srca[0].IN1
+srca[1] => srca[1].IN1
+srca[2] => srca[2].IN1
+srca[3] => srca[3].IN1
+srca[4] => srca[4].IN1
+srca[5] => srca[5].IN1
+srca[6] => srca[6].IN1
+srca[7] => srca[7].IN1
+srca[8] => srca[8].IN1
+srca[9] => srca[9].IN1
+srca[10] => srca[10].IN1
+srca[11] => srca[11].IN1
+srca[12] => srca[12].IN1
+srca[13] => srca[13].IN1
+srca[14] => srca[14].IN1
+srca[15] => srca[15].IN1
+srcb[0] => srcb[0].IN1
+srcb[1] => srcb[1].IN1
+srcb[2] => srcb[2].IN1
+srcb[3] => srcb[3].IN1
+srcb[4] => srcb[4].IN1
+srcb[5] => srcb[5].IN1
+srcb[6] => srcb[6].IN1
+srcb[7] => srcb[7].IN1
+srcb[8] => srcb[8].IN1
+srcb[9] => srcb[9].IN1
+srcb[10] => srcb[10].IN1
+srcb[11] => srcb[11].IN1
+srcb[12] => srcb[12].IN1
+srcb[13] => srcb[13].IN1
+srcb[14] => srcb[14].IN1
+srcb[15] => srcb[15].IN1
+rm[0] => rm[0].IN1
+rm[1] => rm[1].IN1
+rm[2] => rm[2].IN1
+clk => clk.IN5
+rst => rst.IN5
+result[0] << result[0].DB_MAX_OUTPUT_PORT_TYPE
+result[1] << result[1].DB_MAX_OUTPUT_PORT_TYPE
+result[2] << result[2].DB_MAX_OUTPUT_PORT_TYPE
+result[3] << result[3].DB_MAX_OUTPUT_PORT_TYPE
+result[4] << result[4].DB_MAX_OUTPUT_PORT_TYPE
+result[5] << result[5].DB_MAX_OUTPUT_PORT_TYPE
+result[6] << result[6].DB_MAX_OUTPUT_PORT_TYPE
+result[7] << result[7].DB_MAX_OUTPUT_PORT_TYPE
+result[8] << result[8].DB_MAX_OUTPUT_PORT_TYPE
+result[9] << result[9].DB_MAX_OUTPUT_PORT_TYPE
+result[10] << result[10].DB_MAX_OUTPUT_PORT_TYPE
+result[11] << result[11].DB_MAX_OUTPUT_PORT_TYPE
+result[12] << result[12].DB_MAX_OUTPUT_PORT_TYPE
+result[13] << result[13].DB_MAX_OUTPUT_PORT_TYPE
+result[14] << result[14].DB_MAX_OUTPUT_PORT_TYPE
+result[15] << result[15].DB_MAX_OUTPUT_PORT_TYPE
+fflags[0] << fflags[0].DB_MAX_OUTPUT_PORT_TYPE
+fflags[1] << fflags[1].DB_MAX_OUTPUT_PORT_TYPE
+fflags[2] << fflags[2].DB_MAX_OUTPUT_PORT_TYPE
+fflags[3] << fflags[3].DB_MAX_OUTPUT_PORT_TYPE
+fflags[4] << fflags[4].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|Register:srca_reg
+in[0] => out.DATAB
+in[1] => out.DATAB
+in[2] => out.DATAB
+in[3] => out.DATAB
+in[4] => out.DATAB
+in[5] => out.DATAB
+in[6] => out.DATAB
+in[7] => out.DATAB
+in[8] => out.DATAB
+in[9] => out.DATAB
+in[10] => out.DATAB
+in[11] => out.DATAB
+in[12] => out.DATAB
+in[13] => out.DATAB
+in[14] => out.DATAB
+in[15] => out.DATAB
+clk => out[0]~reg0.CLK
+clk => out[1]~reg0.CLK
+clk => out[2]~reg0.CLK
+clk => out[3]~reg0.CLK
+clk => out[4]~reg0.CLK
+clk => out[5]~reg0.CLK
+clk => out[6]~reg0.CLK
+clk => out[7]~reg0.CLK
+clk => out[8]~reg0.CLK
+clk => out[9]~reg0.CLK
+clk => out[10]~reg0.CLK
+clk => out[11]~reg0.CLK
+clk => out[12]~reg0.CLK
+clk => out[13]~reg0.CLK
+clk => out[14]~reg0.CLK
+clk => out[15]~reg0.CLK
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+out[0] <= out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[5] <= out[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[6] <= out[6]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[7] <= out[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[8] <= out[8]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[9] <= out[9]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[10] <= out[10]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[11] <= out[11]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[12] <= out[12]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[13] <= out[13]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[14] <= out[14]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[15] <= out[15]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|Register:srcb_reg
+in[0] => out.DATAB
+in[1] => out.DATAB
+in[2] => out.DATAB
+in[3] => out.DATAB
+in[4] => out.DATAB
+in[5] => out.DATAB
+in[6] => out.DATAB
+in[7] => out.DATAB
+in[8] => out.DATAB
+in[9] => out.DATAB
+in[10] => out.DATAB
+in[11] => out.DATAB
+in[12] => out.DATAB
+in[13] => out.DATAB
+in[14] => out.DATAB
+in[15] => out.DATAB
+clk => out[0]~reg0.CLK
+clk => out[1]~reg0.CLK
+clk => out[2]~reg0.CLK
+clk => out[3]~reg0.CLK
+clk => out[4]~reg0.CLK
+clk => out[5]~reg0.CLK
+clk => out[6]~reg0.CLK
+clk => out[7]~reg0.CLK
+clk => out[8]~reg0.CLK
+clk => out[9]~reg0.CLK
+clk => out[10]~reg0.CLK
+clk => out[11]~reg0.CLK
+clk => out[12]~reg0.CLK
+clk => out[13]~reg0.CLK
+clk => out[14]~reg0.CLK
+clk => out[15]~reg0.CLK
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+out[0] <= out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[5] <= out[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[6] <= out[6]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[7] <= out[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[8] <= out[8]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[9] <= out[9]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[10] <= out[10]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[11] <= out[11]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[12] <= out[12]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[13] <= out[13]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[14] <= out[14]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[15] <= out[15]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|Register:rm_reg
+in[0] => out.DATAB
+in[1] => out.DATAB
+in[2] => out.DATAB
+clk => out[0]~reg0.CLK
+clk => out[1]~reg0.CLK
+clk => out[2]~reg0.CLK
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+out[0] <= out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|Register:result_reg
+in[0] => out.DATAB
+in[1] => out.DATAB
+in[2] => out.DATAB
+in[3] => out.DATAB
+in[4] => out.DATAB
+in[5] => out.DATAB
+in[6] => out.DATAB
+in[7] => out.DATAB
+in[8] => out.DATAB
+in[9] => out.DATAB
+in[10] => out.DATAB
+in[11] => out.DATAB
+in[12] => out.DATAB
+in[13] => out.DATAB
+in[14] => out.DATAB
+in[15] => out.DATAB
+clk => out[0]~reg0.CLK
+clk => out[1]~reg0.CLK
+clk => out[2]~reg0.CLK
+clk => out[3]~reg0.CLK
+clk => out[4]~reg0.CLK
+clk => out[5]~reg0.CLK
+clk => out[6]~reg0.CLK
+clk => out[7]~reg0.CLK
+clk => out[8]~reg0.CLK
+clk => out[9]~reg0.CLK
+clk => out[10]~reg0.CLK
+clk => out[11]~reg0.CLK
+clk => out[12]~reg0.CLK
+clk => out[13]~reg0.CLK
+clk => out[14]~reg0.CLK
+clk => out[15]~reg0.CLK
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+out[0] <= out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[5] <= out[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[6] <= out[6]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[7] <= out[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[8] <= out[8]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[9] <= out[9]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[10] <= out[10]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[11] <= out[11]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[12] <= out[12]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[13] <= out[13]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[14] <= out[14]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[15] <= out[15]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|Register:fflags_reg
+in[0] => out.DATAB
+in[1] => out.DATAB
+in[2] => out.DATAB
+in[3] => out.DATAB
+in[4] => out.DATAB
+clk => out[0]~reg0.CLK
+clk => out[1]~reg0.CLK
+clk => out[2]~reg0.CLK
+clk => out[3]~reg0.CLK
+clk => out[4]~reg0.CLK
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+rst => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+ena => out.OUTPUTSELECT
+out[0] <= out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+in[8] => in[8].IN1
+in[9] => in[9].IN1
+in[10] => in[10].IN1
+in[11] => in[11].IN1
+in[12] => in[12].IN1
+in[13] => in[13].IN1
+in[14] => in[14].IN1
+in[15] => in[15].IN1
+in[16] => in[16].IN1
+in[17] => in[17].IN1
+in[18] => in[18].IN1
+in[19] => in[19].IN1
+in[20] => in[20].IN1
+in[21] => in[21].IN1
+in[22] => in[22].IN1
+in[23] => in[23].IN1
+in[24] => in[24].IN1
+in[25] => in[25].IN1
+in[26] => in[26].IN1
+in[27] => in[27].IN1
+in[28] => in[28].IN1
+in[29] => in[29].IN1
+in[30] => in[30].IN1
+in[31] => in[31].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[5] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+in[8] => in[8].IN1
+in[9] => in[9].IN1
+in[10] => in[10].IN1
+in[11] => in[11].IN1
+in[12] => in[12].IN1
+in[13] => in[13].IN1
+in[14] => in[14].IN1
+in[15] => in[15].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+in[8] => in[8].IN1
+in[9] => in[9].IN1
+in[10] => in[10].IN1
+in[11] => in[11].IN1
+in[12] => in[12].IN1
+in[13] => in[13].IN1
+in[14] => in[14].IN1
+in[15] => in[15].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Ze|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+in[8] => in[8].IN1
+in[9] => in[9].IN1
+in[10] => in[10].IN1
+in[11] => in[11].IN1
+in[12] => in[12].IN1
+in[13] => in[13].IN1
+in[14] => in[14].IN1
+in[15] => in[15].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zea|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+in[8] => in[8].IN1
+in[9] => in[9].IN1
+in[10] => in[10].IN1
+in[11] => in[11].IN1
+in[12] => in[12].IN1
+in[13] => in[13].IN1
+in[14] => in[14].IN1
+in[15] => in[15].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+in[4] => in[4].IN1
+in[5] => in[5].IN1
+in[6] => in[6].IN1
+in[7] => in[7].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+in[2] => in[2].IN1
+in[3] => in[3].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => in[0].IN1
+in[1] => in[1].IN1
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_hi
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|fp_mul|CLZ:Zeb|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo|CLZ:recursive_case.clz_lo
+in[0] => out[0].DATAIN
+out[0] <= in[0].DB_MAX_OUTPUT_PORT_TYPE
+
+

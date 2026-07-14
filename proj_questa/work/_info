@@ -14,41 +14,41 @@ Z1 dC:/Escuela/FP_Multiplier/proj_questa
 T_opt
 !i145 1
 !i144 0
-!s110 1783989054
-VJ38QI4oJDTaN4ZY:gle8Y2
+!s110 1783990095
+VGIT95mKQ]GP;[dF1mL4:T3
 04 9 4 work tb_fp_mul fast 0
-=1-44e517c92f75-6a55833d-60-5b54
+=1-44e517c92f75-6a55874e-321-193c
 R0
 !s12f OEM100
 !s12b OEM100
-!s124 OEM10U127 
+!s124 OEM10U132 
 !s135 nogc
 o-quiet -auto_acc_if_foreign -work work +acc
 tCvgOpt 0 defaultOptions 1107585188
 n@_opt
 OL;O;2025.2;82
 vCLZ
-Z2 2../src/fp_mul.sv|../src/tb_fp_mul.sv
+Z2 2../src/Register.sv|../src/fp_mul.sv|../src/tb_fp_mul.sv
 Z3 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
-Z4 !s110 1783989052
+Z4 !s110 1783990094
 !i10b 1
-!s100 ;[_MLIjm9OfI0[68Ik4F=0
-IA=5[58:]YOM_CZUL:@E;71
+!s100 M9GE=Y3[zzbZA=zhUZiIj0
+I:SAKZ;W4i_oJE_OAfJzB81
 S1
 R1
-Z5 w1783759511
+Z5 w1783990023
 Z6 8../src/fp_mul.sv
 Z7 F../src/fp_mul.sv
 !i122 0
-L0 132 46
+L0 145 46
 Z8 VDg1SIo80bB@j0V0VzS_@n1
 Z9 OL;L;2025.2;82
 r1
 !s85 0
 31
-Z10 !s108 1783989052.000000
-Z11 !s107 ../src/tb_fp_mul.sv|../src/fp_mul.sv|
-Z12 !s90 -sv|../src/fp_mul.sv|../src/tb_fp_mul.sv|
+Z10 !s108 1783990094.000000
+Z11 !s107 ../src/tb_fp_mul.sv|../src/fp_mul.sv|../src/Register.sv|
+Z12 !s90 -sv|../src/Register.sv|../src/fp_mul.sv|../src/tb_fp_mul.sv|
 !i113 0
 Z13 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
 Z14 tCvgOpt 0 defaultOptions 1085333592
@@ -58,15 +58,15 @@ R2
 R3
 R4
 !i10b 1
-!s100 oWeiD]P^mB;E32F9OR[M^3
-I:ckj=a>L3M_4lDjh:f;N]1
+!s100 cOHHzFLWa^OW37_:IkK=H0
+I^Z3FC7GcVgNcY2U9H63:c2
 S1
 R1
 R5
 R6
 R7
 !i122 0
-L0 1 128
+L0 1 141
 R8
 R9
 r1
@@ -78,20 +78,72 @@ R12
 !i113 0
 R13
 R14
+vRegister
+R2
+R3
+R4
+!i10b 1
+!s100 0:`cR=2kE]V@2>6UDY;J?3
+IGd3MDRI2ndlN1oHN5<VOl2
+S1
+R1
+Z15 w1782530871
+Z16 8../src/Register.sv
+Z17 F../src/Register.sv
+!i122 0
+L0 1 23
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+n@register
+vRegister_DW
+R2
+R3
+R4
+!i10b 1
+!s100 =Si<JJ7UVL<D5;;E<E6<Y2
+IaI8f1GoZ[GU8zFYa3K0Mj3
+S1
+R1
+R15
+R16
+R17
+!i122 0
+L0 26 27
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+n@register_@d@w
 vtb_fp_mul
 R2
 R3
 R4
 !i10b 1
-!s100 3VJ`6^:lZb7UT0`CgHPOk2
-I66WWz`2Lc0VjP8RM5MMDg2
+!s100 lAhB5CS:gUifk?h4dKHMX2
+Ia[F>NZen`BamNmd_h:kkb2
 S1
 R1
-w1783757625
+w1783990087
 8../src/tb_fp_mul.sv
 F../src/tb_fp_mul.sv
 !i122 0
-L0 3 234
+L0 3 238
 R8
 R9
 r1

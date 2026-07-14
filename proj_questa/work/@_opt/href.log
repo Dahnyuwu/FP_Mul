@@ -1,7 +1,7 @@
 BEGIN 1:fp_mul:fast:work
-    g_ :  1:tb_fp_mul:fast:work
-    s_ :  1:tb_fp_mul:fast:work
     l_ :  1:tb_fp_mul:fast:work
     r_ :  1:tb_fp_mul:fast:work
     m_f_1_ :  1:tb_fp_mul:fast:work
+    g_ :  1:tb_fp_mul:fast:work
+    s_ :  1:tb_fp_mul:fast:work
 END 

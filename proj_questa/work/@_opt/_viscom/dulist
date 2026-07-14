@@ -1,8 +1,11 @@
+1 8 Register 4 fast 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 41 0
+1 8 Register 7 fast__1 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 41 0
+1 8 Register 7 fast__2 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 41 0
 1 3 CLZ 4 fast 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 98 0
 1 3 CLZ 7 fast__1 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 163 0
 1 3 CLZ 7 fast__2 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 163 0
 1 3 CLZ 7 fast__3 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 163 0
 1 3 CLZ 7 fast__4 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 163 0
 1 3 CLZ 7 fast__5 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 163 0
-1 6 fp_mul 4 fast 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 131072 0 410 0
-1 9 tb_fp_mul 4 fast 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 278 0
+1 6 fp_mul 4 fast 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 131072 0 464 0
+1 9 tb_fp_mul 4 fast 41 C:/Escuela/FP_Multiplier/proj_questa/work 0 0 0 0 287 0
