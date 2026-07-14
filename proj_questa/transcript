@@ -14,7 +14,7 @@
 # Compilación
 # vlog -sv ../src/*.sv
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
-# Start time: 02:44:51 on Jul 11,2026
+# Start time: 18:30:52 on Jul 13,2026
 # vlog -sv ../src/fp_mul.sv ../src/tb_fp_mul.sv 
 # ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
 # -- Compiling module fp_mul
@@ -23,14 +23,14 @@
 # 
 # Top level modules:
 # 	tb_fp_mul
-# End time: 02:44:51 on Jul 11,2026, Elapsed time: 0:00:00
+# End time: 18:30:52 on Jul 13,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # Simulación
 # vsim -voptargs=+acc work.tb_fp_mul
 # ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
 # vsim -voptargs="+acc" work.tb_fp_mul 
-# Start time: 02:44:51 on Jul 11,2026
+# Start time: 18:30:52 on Jul 13,2026
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
 # ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
@@ -58,14 +58,14 @@
 # Loading work.CLZ(fast__2)
 # Loading work.CLZ(fast__1)
 # Loading work.CLZ(fast)
-# ** Warning: (vsim-3015) [PCDPC] - Port size (16) does not match connection size (11) for port 'in'. The port definition is at: ../src/fp_mul.sv(139).
-#    Time: 0 ns  Iteration: 0  Instance: /tb_fp_mul/dut/Zea File: ../src/fp_mul.sv Line: 126
-# ** Warning: (vsim-3015) [PCDPC] - Port size (5) does not match connection size (4) for port 'out'. The port definition is at: ../src/fp_mul.sv(142).
-#    Time: 0 ns  Iteration: 0  Instance: /tb_fp_mul/dut/Zea File: ../src/fp_mul.sv Line: 126
-# ** Warning: (vsim-3015) [PCDPC] - Port size (16) does not match connection size (11) for port 'in'. The port definition is at: ../src/fp_mul.sv(139).
-#    Time: 0 ns  Iteration: 0  Instance: /tb_fp_mul/dut/Zeb File: ../src/fp_mul.sv Line: 127
-# ** Warning: (vsim-3015) [PCDPC] - Port size (5) does not match connection size (4) for port 'out'. The port definition is at: ../src/fp_mul.sv(142).
-#    Time: 0 ns  Iteration: 0  Instance: /tb_fp_mul/dut/Zeb File: ../src/fp_mul.sv Line: 127
+# ** Warning: (vsim-3015) [PCDPC] - Port size (16) does not match connection size (11) for port 'in'. The port definition is at: ../src/fp_mul.sv(138).
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fp_mul/dut/Zea File: ../src/fp_mul.sv Line: 125
+# ** Warning: (vsim-3015) [PCDPC] - Port size (5) does not match connection size (4) for port 'out'. The port definition is at: ../src/fp_mul.sv(141).
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fp_mul/dut/Zea File: ../src/fp_mul.sv Line: 125
+# ** Warning: (vsim-3015) [PCDPC] - Port size (16) does not match connection size (11) for port 'in'. The port definition is at: ../src/fp_mul.sv(138).
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fp_mul/dut/Zeb File: ../src/fp_mul.sv Line: 126
+# ** Warning: (vsim-3015) [PCDPC] - Port size (5) does not match connection size (4) for port 'out'. The port definition is at: ../src/fp_mul.sv(141).
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fp_mul/dut/Zeb File: ../src/fp_mul.sv Line: 126
 # 
 # Corre toda la simulación
 # run -all
@@ -13950,5 +13950,5 @@
 # TEST FAILED
 # ** Note: $finish    : ../src/tb_fp_mul.sv(232)
 #    Time: 9860 ns  Iteration: 1  Instance: /tb_fp_mul
-# End time: 02:44:58 on Jul 11,2026, Elapsed time: 0:00:07
+# End time: 18:30:57 on Jul 13,2026, Elapsed time: 0:00:05
 # Errors: 375, Warnings: 5
